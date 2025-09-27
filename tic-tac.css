@@ -1,4 +1,4 @@
-:root {
+:root { 
     --color-bcg: #1A2A33;
     --color-light-bcg: #1F3641;
     --color-shadow-tile: #141f25;
@@ -10,7 +10,7 @@
     --color-blue-bcg: #65E9E4;
     --color-white: #DBE8ED;
 
-    --space-base: 20px;
+    --space-base: 20px; 
 
     --font-size-desc-sm: 14px;
     --font-size-desk-bs: 16px;
